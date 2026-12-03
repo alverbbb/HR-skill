@@ -8,6 +8,10 @@
 
 从简历中整理工作年限、工作履历、项目经历、技能证据和信息缺口，保留原文依据及未验证状态，不进行岗位匹配或筛选。技能内容可在 [resume-tagger/SKILL.md](resume-tagger/SKILL.md) 查看和编辑。
 
+## resume-screener：岗位匹配与人才评估
+
+对照岗位要求和简历、面试等材料整理岗位相关证据、信息缺口及核实问题，辅助人工评估，不自动作招聘决定。查看 [resume-screener/SKILL.md](resume-screener/SKILL.md)。
+
 ## hr-talking：候选人沟通话术
 
 根据岗位、候选人已知事实和沟通节点，生成适合微信、BOSS 直聘、邮件或电话的中文话术初稿。仅起草，不发送，不编造信息或作招聘决策。技能内容可在 [hr-talking/SKILL.md](hr-talking/SKILL.md) 查看和编辑。
@@ -30,6 +34,10 @@
 
 > 请从 https://github.com/alverbbb/HR-skill/tree/main/resume-tagger 安装 resume-tagger 技能。
 
+安装 resume-screener 时，在 Codex 对话中发送：
+
+> 请从 https://github.com/alverbbb/HR-skill/tree/main/resume-screener 安装 resume-screener 技能。
+
 安装 hr-talking 时，在 Codex 对话中发送：
 
 > 请从 https://github.com/alverbbb/HR-skill/tree/main/hr-talking 安装 hr-talking 技能。
@@ -51,6 +59,10 @@
 
 > 使用 resume-tagger 整理以下简历，提取工作年限、项目经历、技能证据和信息缺口，并标明原文依据。请勿进行岗位匹配或筛选。
 
+使用 resume-screener 的示例：
+
+> 使用 resume-screener 对照以下岗位要求和候选人材料，列出相关证据、信息缺口与待核实问题，供人工评估。
+
 使用 hr-talking 的示例：
 
 > 使用 hr-talking，根据以下岗位信息和沟通节点，起草一条简洁自然的微信邀约话术；缺失信息请标注待确认。
@@ -65,6 +77,6 @@
 
 ## 下载
 
-也可以[下载整个仓库的 ZIP](https://github.com/alverbbb/HR-skill/archive/refs/heads/main.zip)，解压后可分别找到 `jd-builder/SKILL.md` 和 `resume-tagger/SKILL.md`。也可单独下载 [hr-talking 技能包](hr-talking.zip)、[interview-builder 技能包](interview-builder.zip)或 [employee-exit 技能包](employee-exit.zip)。ZIP 便于保存和分享，但下载并解压本身不会自动安装技能；在 Codex 中使用上述安装提示即可。
+也可以[下载整个仓库的 ZIP](https://github.com/alverbbb/HR-skill/archive/refs/heads/main.zip)，解压后可分别找到 `jd-builder/SKILL.md`、`resume-tagger/SKILL.md` 和 `resume-screener/SKILL.md`。也可单独下载 [hr-talking 技能包](hr-talking.zip)、[interview-builder 技能包](interview-builder.zip)或 [employee-exit 技能包](employee-exit.zip)。ZIP 便于保存和分享，但下载并解压本身不会自动安装技能；在 Codex 中使用上述安装提示即可。
 
 技能内容可在 [jd-builder/SKILL.md](jd-builder/SKILL.md) 查看和编辑。
