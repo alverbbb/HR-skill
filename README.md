@@ -1,5 +1,12 @@
 # HR-skill
 
+## hr-workflow：HR 总控与跨会话续接
+
+招聘主线涵盖 JD、人才地图、触达、筛选、面试、Offer 和入职前跟进。hr-talking 贯穿候选人沟通；employee-exit 独立处理。总控只选当前步骤并交接材料，不发送消息或做用人决定。
+
+- [总控 Skill](hr-workflow/SKILL.md) · [跨会话用法](hr-workflow/references/cross-chat.md) · [岗位档案模板](hr-workflow/templates/job-card.md) · [验证样例](hr-workflow/examples/acceptance.md)
+- 已有适用的专项 Skill 不需要重装；当前环境需要能读取要运行的 Skill。安装总控时，在 Codex 中指定当前分支的 `hr-workflow/` 目录。岗位档案和候选人材料保存在用户授权的工作位置，不放进此代码仓库。
+
 ## jd-builder：招聘需求与 JD 整理
 
 将 JD 原文或零散用人需求整理为岗位职责、能力要求、招聘关键词，以及必须项、加分项和可培养项。技能会标注信息缺口和待确认事项，适合 HRBP 招聘沟通。
