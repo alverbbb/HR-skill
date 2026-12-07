@@ -32,6 +32,10 @@
 
 支持离职访谈、协商解除、合规路径核查、补偿测算及交接准备。默认中国大陆，具体规则须按所在地和处理日期核验，并由法务复核。可查看和编辑 [employee-exit/SKILL.md](employee-exit/SKILL.md)。
 
+## 合同助手（contract-helper）
+
+起草劳动、保密、采购及服务等合同，做合规与商业风险审查、版本和附件比对，并整理谈判与签署前待核对事项。适用法律以实际法域、日期和官方现行来源为准。[技能说明](contract-helper/SKILL.md)。
+
 ## 在 Codex 中安装
 
 在自己的 Codex 对话中发送：
@@ -65,6 +69,14 @@
 安装 employee-exit 时，在 Codex 对话中发送：
 
 > 请从 https://github.com/alverbbb/HR-skill/tree/main/employee-exit 安装 employee-exit 技能。
+
+安装「合同助手」时，在自己的 Codex 对话中发送：
+
+> 请从 https://github.com/alverbbb/HR-skill/tree/main/contract-helper 安装「合同助手」到我的全局技能，不限当前项目。
+
+安装后可以说：
+
+> 用合同助手比对旧版和新版，先列付款、违约责任和解约的变化，再给签前应确认的事项。附件没提供就标出来。
 
 安装后，在下一轮对话中即可使用。例如：
 
@@ -102,6 +114,8 @@
 > 使用 employee-exit，帮我梳理以下离职场景的事实、待核实事项、沟通准备和补偿测算；请核查适用地最新官方规则。
 
 ## 下载
+
+[下载「合同助手」ZIP 技能包](contract-helper.zip)（仅含技能说明、参考资料和文本比对脚本）。
 
 也可以[下载整个仓库的 ZIP](https://github.com/alverbbb/HR-skill/archive/refs/heads/main.zip)，解压后可分别找到 `jd-builder/SKILL.md`、`resume-tagger/SKILL.md` 和 `resume-screener/SKILL.md`。也可单独下载 [offer-strategy 技能包](offer-strategy.zip)、[talent-mapping 技能包](talent-mapping.zip)、[hr-talking 技能包](hr-talking.zip)、[interview-builder 技能包](interview-builder.zip)或 [employee-exit 技能包](employee-exit.zip)。ZIP 便于保存和分享，但下载并解压本身不会自动安装技能；在 Codex 中使用上述安装提示即可。
 
